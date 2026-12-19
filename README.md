@@ -15,6 +15,13 @@
 | 1-2 | [codyssey-1-2](https://github.com/gamercross/codyssey-1-2) | 🎯 Console quiz game in Python — OOP with JSON save data | |
 | 1-3 | [codyssey-1-3](https://github.com/gamercross/codyssey-1-3) | 🧮 Mini NPU simulator — MAC operations decide Cross vs X patterns | |
 
+#### ✦ Main course
+
+| Mission | Repository | What I built | |
+|:---:|---|---|:---:|
+| 1-1 | [codyssey-allinone-main-1-1](https://github.com/gamercross/codyssey-allinone-main-1-1) | 👋 One-page portfolio in plain HTML, CSS & JavaScript | [live](https://gamercross.github.io/codyssey-allinone-main-1-1/) |
+| 1-2 | [codyssey-allinone-main-1-2](https://github.com/gamercross/codyssey-allinone-main-1-2) | 🗺️ Route notebook for a game season — React SPA with Supabase login | [live](https://my-route-note.netlify.app) |
+
 <sub>All-in-One repositories carry the <code>codyssey-allinone</code> topic — <a href="https://github.com/search?q=user%3Agamercross+topic%3Acodyssey-allinone&type=repositories">browse them</a></sub>
 
 <br /><br />
