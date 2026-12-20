@@ -2,7 +2,8 @@
   <img src="./assets/chronicle.svg" width="100%" alt="Codyssey Chronicle" />
 
   <sub>Missions from two <b>Codyssey</b> courses: <b>All-in-One</b> and <b>Native</b>.<br />
-  Each mission lives in its own repository. This tome links them in order.</sub>
+  Each mission lives in its own repository. This tome links them in order.<br />
+  Native: completed in November 2026. All-in-One: entrance training completed in November 2026, main course in progress.</sub>
 </div>
 
 <br />
@@ -43,7 +44,7 @@
 | Mission | [test-1](https://github.com/gamercross/test-1) | 🧪 Mission 1 worked through with Floe — the full log | |
 | Mission | [test-2](https://github.com/gamercross/test-2) | 🧪 Mission 2-2 test run planned with Floe | |
 | Mission | [Final-Proj-Result](https://github.com/gamercross/Final-Proj-Result) | ⚖️ One mission, five starting points — comparing what Claude builds | |
-| Mission | [massanger-video](https://github.com/gamercross/massanger-video) | 💬 Messenger video project | |
+| — | [massanger-video](https://github.com/gamercross/massanger-video) | 💬 Messenger video project — an empty repository from June 2023, before the course | |
 
 #### ✦ Final
 
