@@ -16,6 +16,8 @@
 | 1-3 | [codyssey-1-3](https://github.com/gamercross/codyssey-1-3) | 🧮 Mini NPU simulator — MAC operations decide Cross vs X patterns | |
 | Main 1-1 | [codyssey-allinone-main-1-1](https://github.com/gamercross/codyssey-allinone-main-1-1) | 👋 One-page introduction in plain HTML, CSS & JavaScript | [live](https://gamercross.github.io/codyssey-allinone-main-1-1/) |
 
+<sub>I also used AI in these builds. What AI did in each, and what I learned: <a href="https://gamercross.github.io/en/study/codyssey-allinone/">Lessons from All-in-One</a></sub>
+
 <sub>All-in-One repositories carry the <code>codyssey-allinone</code> topic — <a href="https://github.com/search?q=user%3Agamercross+topic%3Acodyssey-allinone&type=repositories">browse them</a></sub>
 
 <br /><br />
