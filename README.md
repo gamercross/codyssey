@@ -2,7 +2,8 @@
   <img src="./assets/chronicle.svg" width="100%" alt="Codyssey Chronicle" />
 
   <sub>Missions from two <b>Codyssey</b> courses: <b>All-in-One</b> and <b>Native</b>.<br />
-  Each mission lives in its own repository. This tome links them in order.</sub>
+  Each mission lives in its own repository. This tome links them in order.<br />
+  Native: completed in November 2026. All-in-One: entrance training completed in November 2026, main course in progress.</sub>
 </div>
 
 <br />
@@ -14,6 +15,9 @@
 | 1-1 | [codyssey-1-1](https://github.com/gamercross/codyssey-1-1) | 🐳 Reproducible dev workstation with Linux CLI, Docker & Git | |
 | 1-2 | [codyssey-1-2](https://github.com/gamercross/codyssey-1-2) | 🎯 Console quiz game in Python — OOP with JSON save data | |
 | 1-3 | [codyssey-1-3](https://github.com/gamercross/codyssey-1-3) | 🧮 Mini NPU simulator — MAC operations decide Cross vs X patterns | |
+| Main 1-1 | [codyssey-allinone-main-1-1](https://github.com/gamercross/codyssey-allinone-main-1-1) | 👋 One-page introduction in plain HTML, CSS & JavaScript | [live](https://gamercross.github.io/codyssey-allinone-main-1-1/) |
+
+<sub>I also used AI in these builds. What AI did in each, and what I learned: <a href="https://gamercross.github.io/en/study/codyssey-allinone/">Lessons from All-in-One</a></sub>
 
 <sub>All-in-One repositories carry the <code>codyssey-allinone</code> topic — <a href="https://github.com/search?q=user%3Agamercross+topic%3Acodyssey-allinone&type=repositories">browse them</a></sub>
 
@@ -40,7 +44,7 @@
 | Mission | [test-1](https://github.com/gamercross/test-1) | 🧪 Mission 1 worked through with Floe — the full log | |
 | Mission | [test-2](https://github.com/gamercross/test-2) | 🧪 Mission 2-2 test run planned with Floe | |
 | Mission | [Final-Proj-Result](https://github.com/gamercross/Final-Proj-Result) | ⚖️ One mission, five starting points — comparing what Claude builds | |
-| Mission | [massanger-video](https://github.com/gamercross/massanger-video) | 💬 Messenger video project | |
+| — | [massanger-video](https://github.com/gamercross/massanger-video) | 💬 Messenger video project — an empty repository from June 2023, before the course | |
 
 #### ✦ Final
 
