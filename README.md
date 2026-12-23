@@ -12,6 +12,8 @@
 
 <img src="./assets/course-i.svg" width="100%" alt="Course I — Codyssey All-in-One" />
 
+#### ✦ Entrance training
+
 | Mission | Repository | What I built | |
 |:---:|---|---|:---:|
 | 1-1 | Private | 🐳 Reproducible dev workstation with Linux CLI, Docker & Git | |
